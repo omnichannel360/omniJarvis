@@ -53,6 +53,7 @@ packages = ["brain", "hands", "policy", "tests"]
 [tool.ruff]
 line-length = 120
 target-version = "py311"
+extend-exclude = [".claude", ".github", ".specify"]
 select = ["E", "F", "W", "I", "N", "UP", "S"]
 ignore = ["E501", "S101"]
 
